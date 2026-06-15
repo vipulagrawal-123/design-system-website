@@ -1,0 +1,28 @@
+{
+  "id": "1bb8a867",
+  "phase": "agent_error",
+  "pageUrl": "/UX4G%20Made%20by%20You.html",
+  "sourceFile": "src/made-by-you.jsx",
+  "expectedVariants": 3,
+  "arrivedVariants": 3,
+  "visibleVariant": 1,
+  "paramValues": {
+    "scale": 19,
+    "weight": "medium"
+  },
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 1,
+  "activeOwner": "77016999",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [
+    {
+      "error": "agent_error",
+      "message": "Session markers not found for id: 1bb8a867"
+    }
+  ],
+  "updatedAt": "2026-05-22T19:54:06.186Z"
+}

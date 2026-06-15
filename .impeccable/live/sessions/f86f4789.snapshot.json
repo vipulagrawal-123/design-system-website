@@ -1,0 +1,23 @@
+{
+  "id": "f86f4789",
+  "phase": "variants_ready",
+  "pageUrl": "/UX4G%20Components.html",
+  "sourceFile": "src/components-page.jsx",
+  "expectedVariants": 3,
+  "arrivedVariants": 3,
+  "visibleVariant": 1,
+  "paramValues": {
+    "gradient-intensity": 0.6,
+    "visual-scale": "comfortable"
+  },
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 7,
+  "activeOwner": "b98ba690",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [],
+  "updatedAt": "2026-05-17T18:54:49.723Z"
+}

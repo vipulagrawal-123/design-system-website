@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-16T00:00:00.000Z",
+  "title": "Design System: UX4G",
+  "extensions": {
+    "colorMeta": {
+      "primary":         { "role": "primary",   "displayName": "Electric Indigo",   "canonical": "#6a4eff", "tonalRamp": ["#1a0e3d","#24145c","#301c7d","#3d239f","#4a2bc2","#6a4eff","#a391ff","#c0b3ff","#dcd4ff","#f2efff"] },
+      "primary-deep":    { "role": "primary",   "displayName": "Deep Indigo",       "canonical": "#4a2bc2", "tonalRamp": ["#1a0e3d","#24145c","#301c7d","#3d239f","#4a2bc2","#6a4eff","#8670ff","#a391ff","#c0b3ff","#dcd4ff"] },
+      "primary-dark":    { "role": "primary",   "displayName": "Near-Indigo Night", "canonical": "#301c7d", "tonalRamp": ["#0d0826","#1a0e3d","#24145c","#301c7d","#3d239f","#4a2bc2","#6a4eff","#8670ff","#a391ff","#c0b3ff"] },
+      "primary-tint":    { "role": "primary",   "displayName": "Lavender Wash",     "canonical": "#f2efff", "tonalRamp": ["#dcd4ff","#e4deff","#ebe7ff","#f0edff","#f2efff","#f5f3ff","#f8f7ff","#faf9ff","#fcfbff","#fefeff"] },
+      "amber":           { "role": "secondary", "displayName": "Signal Amber",      "canonical": "#ffa827", "tonalRamp": ["#612800","#873c05","#ad530a","#d46f13","#ff8f1f","#ffa827","#ffc973","#ffd899","#ffe7bf","#fff3e6"] },
+      "ink":             { "role": "neutral",   "displayName": "Ink Black",         "canonical": "#171717", "tonalRamp": ["#000000","#0a0a0a","#111111","#171717","#262626","#404040","#737373","#a1a1a1","#d9d9d9","#f5f5f5"] },
+      "neutral-50":      { "role": "neutral",   "displayName": "Near White",        "canonical": "#fafafa", "tonalRamp": ["#e5e5e5","#ededed","#f0f0f0","#f3f3f3","#f5f5f5","#f7f7f7","#f9f9f9","#fafafa","#fcfcfc","#ffffff"] }
+    },
+    "typographyMeta": {
+      "display":    { "displayName": "Display",    "purpose": "Hero section and single per-page landmark headings only. 80px / weight 800." },
+      "headline":   { "displayName": "Headline",   "purpose": "Major section titles. One per section." },
+      "title":      { "displayName": "Title",      "purpose": "Component category headings and card-level emphasis." },
+      "body":       { "displayName": "Body",       "purpose": "All documentation copy. Max 72ch line length." },
+      "body-large": { "displayName": "Body Large", "purpose": "Introductory paragraphs and hero supporting copy. Max 68ch." },
+      "label":      { "displayName": "Label",      "purpose": "Tags, status indicators, anatomy callouts. Uppercase, tracked." }
+    },
+    "shadows": [
+      { "name": "ambient-lift",    "value": "0 6px 14px -6px rgba(48,28,125,0.5)",                                               "purpose": "Card and thumbnail hover elevation. Purple-tinted signature shadow." },
+      { "name": "modal",           "value": "0 20px 40px -12px rgba(48,28,125,0.35), 0 4px 8px rgba(0,0,0,0.08)",               "purpose": "Floating overlays: modals, drawers, popovers." },
+      { "name": "focus-ring",      "value": "0 0 0 3px rgba(106,78,255,0.25)",                                                   "purpose": "Keyboard focus indicator on inputs and interactive elements." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo",   "value": "cubic-bezier(0.16, 1, 0.3, 1)",   "purpose": "Default easing for all interface transitions. Confident, decisive." },
+      { "name": "ease-out-quint",  "value": "cubic-bezier(0.22, 1, 0.36, 1)",  "purpose": "Slightly snappier alternative for smaller elements." },
+      { "name": "ease-icon-slide", "value": "cubic-bezier(0.32, 0.72, 0, 1)",  "purpose": "Hero button icon translate and scale. Longer 700ms duration." },
+      { "name": "card-entrance",   "value": "scale(0.92) blur(8px) → scale(1) blur(0), 0.45s ease-out-expo, staggered 45ms per card", "purpose": "Scroll-triggered entrance for component grid cards." }
+    ],
+    "breakpoints": [
+      { "name": "mobile",  "value": "480px" },
+      { "name": "tablet",  "value": "768px" },
+      { "name": "desktop", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button (Site Hero)",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Near-black pill button with internal icon circle. Used for the main site CTAs.",
+      "html": "<button class=\"ds-btn-primary\"><span>Get Started</span><div class=\"ds-btn-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><path d=\"M5 12h14M12 5l7 7-7 7\"/></svg></div></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 16px; padding: 12px 12px 12px 24px; background: #171717; color: #fafafa; border: none; border-radius: 999px; font-family: 'Schibsted Grotesk', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: background 200ms cubic-bezier(0.16,1,0.3,1), transform 200ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { background: #262626; transform: scale(0.98); } .ds-btn-icon { width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; transition: background 700ms cubic-bezier(0.32,0.72,0,1), transform 700ms cubic-bezier(0.32,0.72,0,1); } .ds-btn-primary:hover .ds-btn-icon { background: #6a4eff; transform: translateX(4px) scale(1.05); } .ds-btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(106,78,255,0.25); }"
+    },
+    {
+      "name": "Brand CTA Button",
+      "kind": "button",
+      "refersTo": "button-brand",
+      "description": "Electric Indigo pill button for component page actions.",
+      "html": "<button class=\"ds-btn-brand\">View Component</button>",
+      "css": ".ds-btn-brand { display: inline-flex; align-items: center; gap: 8px; padding: 10px 22px; background: #6a4eff; color: #fff; border: none; border-radius: 999px; font-family: 'Schibsted Grotesk', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: background 200ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-brand:hover { background: #4a2bc2; } .ds-btn-brand:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(106,78,255,0.25); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined pill button for secondary actions.",
+      "html": "<button class=\"ds-btn-ghost\">Component Library <span>↗</span></button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; background: transparent; color: #171717; border: 1.5px solid #d9d9d9; border-radius: 999px; font-family: 'Schibsted Grotesk', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: background 200ms cubic-bezier(0.16,1,0.3,1), border-color 200ms; } .ds-btn-ghost:hover { background: #f5f5f5; border-color: #a1a1a1; } .ds-btn-ghost:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(106,78,255,0.25); }"
+    },
+    {
+      "name": "Component Card (Grid)",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Grid-view component tile with purple hero thumbnail and name label.",
+      "html": "<div class=\"ds-cx-card\" role=\"link\" tabindex=\"0\"><div class=\"ds-cx-thumb\"><span class=\"ds-cx-grain\"></span><span class=\"ds-cx-glow\"></span><div class=\"ds-cx-stage\"><div style=\"background:#fff;border-radius:999px;padding:9px 22px 9px 14px;display:flex;align-items:center;gap:8px;box-shadow:0 6px 14px -6px rgba(48,28,125,0.5)\"><span style=\"width:56px;height:7px;border-radius:3.5px;background:#301c7d\"></span><span style=\"font-weight:800;color:#301c7d;font-size:14px\">→</span></div></div></div><div class=\"ds-cx-meta\"><h3 class=\"ds-cx-name\">Button</h3></div></div>",
+      "css": ".ds-cx-card { background: #fff; border-radius: 14px; overflow: hidden; cursor: pointer; transition: transform 0.25s cubic-bezier(0.16,1,0.3,1), box-shadow 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-cx-card:hover { transform: scale(1.02); box-shadow: 0 6px 14px -6px rgba(48,28,125,0.5); } .ds-cx-thumb { background: linear-gradient(135deg,#6a4eff,#4a2bc2); height: 200px; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; } .ds-cx-grain { position:absolute;inset:0;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E\") repeat; opacity: 0.5; } .ds-cx-glow { position:absolute;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(255,168,39,0.35),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%); } .ds-cx-stage { position:relative;z-index:2;display:flex;align-items:center;justify-content:center;padding:16px; } .ds-cx-meta { padding: 14px 16px 16px; } .ds-cx-name { font-family:'Schibsted Grotesk',sans-serif; font-size:14px; font-weight:700; color:#171717; margin:0; letter-spacing:-0.01em; }"
+    },
+    {
+      "name": "Chip / Tag",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Filter chip used for component category navigation.",
+      "html": "<button class=\"ds-chip ds-chip--active\">Form Elements</button>",
+      "css": ".ds-chip { display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;font-family:'Noto Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:0.04em;cursor:pointer;border:none;transition:background 150ms,color 150ms; } .ds-chip { background:#f5f5f5;color:#404040; } .ds-chip:hover { background:#f2efff;color:#301c7d; } .ds-chip--active { background:#f2efff;color:#301c7d; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Standard form input with focus halo.",
+      "html": "<div class=\"ds-input-wrap\"><label class=\"ds-label\" for=\"ds-inp\">Full name</label><input class=\"ds-input\" id=\"ds-inp\" type=\"text\" placeholder=\"Rahul Sharma\"></div>",
+      "css": ".ds-input-wrap { display:flex;flex-direction:column;gap:6px; } .ds-label { font-family:'Noto Sans',sans-serif;font-size:12px;font-weight:600;color:#404040;letter-spacing:0.04em;text-transform:uppercase; } .ds-input { padding:10px 14px;background:#fafafa;border:1.5px solid #d9d9d9;border-radius:8px;font-family:'Noto Sans',sans-serif;font-size:16px;color:#171717;outline:none;transition:border-color 150ms,box-shadow 150ms; } .ds-input::placeholder { color:#a1a1a1; } .ds-input:focus { border-color:#6a4eff;box-shadow:0 0 0 3px rgba(106,78,255,0.25); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Civic Atlas",
+    "overview": "UX4G is the authoritative navigational reference for Indian government digital design. Like a well-made atlas, it serves two audiences in the same moment: the designer charting new territory and the developer following a precise route. Every page is organized for fast lookup, every component is documented to resolve ambiguity, and the visual language earns trust through consistency and craft, not decoration.\n\nThe register is brand: the site's quality IS the argument. A sloppy documentation site undermines every component it documents. Because UX4G is the design system for a billion citizens, this site must demonstrate that Indian government digital work competes at the highest international level, not aspires to it. The ambition is quiet but absolute.\n\nThe aesthetic is committed: deep indigo-purple carries 40-60% of any given surface, with amber used surgically as a directive signal. Backgrounds are near-white with a neutral-warm cast, never pure white. Type is large and assured. Spacing is generous. Hierarchy is engineered, not felt.",
+    "keyCharacteristics": [
+      "Indigo-to-violet primary palette with amber as the single accent, never both at once",
+      "Schibsted Grotesk for display and UI headings; Noto Sans for body (22 Indic scripts)",
+      "Generous whitespace with tight internal component density",
+      "Flat surfaces with purple-tinted shadows (never neutral gray)",
+      "Scale + blur dissolve on scroll-triggered card entrances (0.45s expo-out)",
+      "No gradients in body copy; no glassmorphism; no side-stripe borders"
+    ],
+    "rules": [
+      { "name": "The One Amber Rule",       "body": "Signal Amber (#ffa827) appears at most once per viewport, on the single most directive element. Its rarity is the point; two amber elements cancel each other.", "section": "colors" },
+      { "name": "The Purple Shadow Rule",   "body": "Box-shadows on elevated cards use rgba(48,28,125,0.5) as the shadow color, not neutral gray. Every surface that floats is tinted toward the brand.", "section": "colors" },
+      { "name": "The Two-Font Rule",        "body": "Schibsted Grotesk and Noto Sans are the only type families on the documentation site. No third typeface.", "section": "typography" },
+      { "name": "The No-Gradient-Text Rule","body": "background-clip: text with a gradient is prohibited. Headline emphasis is achieved through size and weight, not color shifts.", "section": "typography" },
+      { "name": "The Purple Tint Rule",     "body": "No neutral-gray shadows. Every shadow that lifts a surface toward the user is tinted rgba(48,28,125,...). If it casts a shadow, it acknowledges the brand.", "section": "elevation" },
+      { "name": "The Flat-By-Default Rule", "body": "Sections, text blocks, and static containers carry no shadow at rest. Elevation appears only when an element floats or is interacted with.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use rgba(48,28,125,0.5) as the shadow color for any elevated card. Purple-tinted shadows are the signature.",
+      "Do keep Signal Amber to one use per viewport.",
+      "Do use Schibsted Grotesk at negative tracking for display sizes.",
+      "Do set Noto Sans as the body font for all textual content.",
+      "Do animate cards on scroll with the scale + blur dissolve (scale from 0.92, blur from 8px, 0.45s ease-out-expo).",
+      "Do use cubic-bezier(0.16, 1, 0.3, 1) for all interface transitions.",
+      "Do use pill radius (999px) on all buttons and filter chips.",
+      "Do keep body line length between 65-75ch.",
+      "Do use Near White (#fafafa) for card surfaces and input backgrounds, not pure #fff."
+    ],
+    "donts": [
+      "Don't make a generic SaaS docs site: white-background component grids with no personality.",
+      "Don't reproduce old government web patterns: table-heavy layouts, maroon-on-grey color schemes.",
+      "Don't use startup-landing-page framing: gradient blobs, floating 3D cards, marketing copy.",
+      "Don't use gradient text (background-clip: text + gradient). Never.",
+      "Don't use border-left or border-right greater than 1px as a colored stripe on cards or list items.",
+      "Don't use neutral gray shadows. If a surface casts a shadow, it should be purple-tinted.",
+      "Don't animate CSS layout properties. Use transform and opacity only.",
+      "Don't use bounce or elastic easing curves.",
+      "Don't use glassmorphism as a default.",
+      "Don't introduce a third typeface. Schibsted Grotesk + Noto Sans is the complete palette.",
+      "Don't center-align body paragraphs."
+    ]
+  }
+}

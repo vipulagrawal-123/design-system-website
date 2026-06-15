@@ -1,0 +1,25 @@
+{
+  "id": "eee7b0bb",
+  "phase": "agent_error",
+  "pageUrl": "/index.html",
+  "sourceFile": null,
+  "expectedVariants": 3,
+  "arrivedVariants": 0,
+  "visibleVariant": 0,
+  "paramValues": {},
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 1,
+  "activeOwner": "4c07f0f3",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [
+    {
+      "error": "agent_error",
+      "message": "Duplicate session — handled by newer event"
+    }
+  ],
+  "updatedAt": "2026-05-16T17:31:02.032Z"
+}

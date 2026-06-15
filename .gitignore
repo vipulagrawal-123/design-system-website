@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# OS / editor cruft
+.DS_Store
+*.log
+Thumbs.db
+.vscode/
+.idea/
+
+# Transient
+*.tmp
+.cache/

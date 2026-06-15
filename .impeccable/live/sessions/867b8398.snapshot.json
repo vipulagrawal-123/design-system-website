@@ -1,0 +1,22 @@
+{
+  "id": "867b8398",
+  "phase": "discarded",
+  "pageUrl": "/index.html",
+  "sourceFile": "src/app.jsx",
+  "expectedVariants": 3,
+  "arrivedVariants": 3,
+  "visibleVariant": 2,
+  "paramValues": {
+    "panel-tint": false
+  },
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 12,
+  "activeOwner": "5ef86365",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [],
+  "updatedAt": "2026-05-16T17:41:57.236Z"
+}

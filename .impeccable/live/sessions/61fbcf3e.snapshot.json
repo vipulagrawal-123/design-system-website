@@ -1,0 +1,25 @@
+{
+  "id": "61fbcf3e",
+  "phase": "agent_error",
+  "pageUrl": "/UX4G%20Foundations.html",
+  "sourceFile": null,
+  "expectedVariants": 3,
+  "arrivedVariants": 0,
+  "visibleVariant": 0,
+  "paramValues": {},
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 1,
+  "activeOwner": "d8018032",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [
+    {
+      "error": "agent_error",
+      "message": "Need to pick the whole grid to vary all 6 graphics at once — picker reset"
+    }
+  ],
+  "updatedAt": "2026-05-17T20:25:55.402Z"
+}

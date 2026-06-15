@@ -1,0 +1,44 @@
+{
+  "id": "8c9fe300",
+  "phase": "discarded",
+  "pageUrl": "/UX4G%20Made%20by%20You.html",
+  "sourceFile": "src/made-by-you.jsx",
+  "expectedVariants": 3,
+  "arrivedVariants": 3,
+  "visibleVariant": 3,
+  "paramValues": {
+    "pull": 4,
+    "underline-color": "primary"
+  },
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 16,
+  "activeOwner": "49f2d5e5",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 11
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 12
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 13
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 14
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 15
+    }
+  ],
+  "updatedAt": "2026-06-04T11:02:09.461Z"
+}

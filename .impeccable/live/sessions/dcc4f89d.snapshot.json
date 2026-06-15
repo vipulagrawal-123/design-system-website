@@ -1,0 +1,40 @@
+{
+  "id": "dcc4f89d",
+  "phase": "discarded",
+  "pageUrl": "/UX4G%20Foundations.html",
+  "sourceFile": "src/foundations.jsx",
+  "expectedVariants": 3,
+  "arrivedVariants": 3,
+  "visibleVariant": 3,
+  "paramValues": {
+    "panel-h": 200,
+    "chip": "pill"
+  },
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 25,
+  "activeOwner": "f80c106c",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 14
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 15
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 16
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 17
+    }
+  ],
+  "updatedAt": "2026-05-17T19:44:18.793Z"
+}

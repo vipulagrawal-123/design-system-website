@@ -1,0 +1,49 @@
+{
+  "id": "fc15a97b",
+  "phase": "completed",
+  "pageUrl": "/UX4G%20Made%20by%20You.html",
+  "sourceFile": "src/made-by-you.jsx",
+  "expectedVariants": 3,
+  "arrivedVariants": 3,
+  "visibleVariant": 3,
+  "paramValues": {
+    "split": "balanced",
+    "glow": 0.5
+  },
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 19,
+  "activeOwner": "58ee1456",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 6
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 7
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 8
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 9
+    },
+    {
+      "error": "stale_checkpoint_ignored",
+      "revision": 10
+    },
+    {
+      "error": "carbonize_cleanup_required",
+      "file": "src/made-by-you.jsx",
+      "message": "Accepted variant still has carbonize markers that must be folded into source CSS."
+    }
+  ],
+  "updatedAt": "2026-05-18T20:28:56.473Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "a0bc000f",
+  "phase": "discarded",
+  "pageUrl": "/UX4G%20Made%20by%20You.html",
+  "sourceFile": "src/made-by-you.jsx",
+  "expectedVariants": 3,
+  "arrivedVariants": 3,
+  "visibleVariant": 1,
+  "paramValues": {
+    "headline-scale": 1,
+    "secondary-style": "text-link"
+  },
+  "pendingEventSeq": null,
+  "pendingEvent": null,
+  "deliveryLease": null,
+  "checkpointRevision": 5,
+  "activeOwner": "76ff2df4",
+  "sourceMarkers": {},
+  "fallbackMode": null,
+  "annotationArtifacts": [],
+  "diagnostics": [],
+  "updatedAt": "2026-05-19T20:21:37.498Z"
+}

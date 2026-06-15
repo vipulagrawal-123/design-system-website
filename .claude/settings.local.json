@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/akarshanchauhan/Documents -name \"*.css\" -o -name \"*.jsx\" | grep -E \"\\(ux4g|component\\)\" | head -20)",
+      "Bash(node \"/Users/akarshanchauhan/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/e2f62d0c-b94d-44bb-9a17-b50271bb5648/c11ec88e-8d4e-4c1b-8fd4-f9009e739aaa/skills/impeccable/scripts/live.mjs\")",
+      "Bash(node \"/Users/akarshanchauhan/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/e2f62d0c-b94d-44bb-9a17-b50271bb5648/c11ec88e-8d4e-4c1b-8fd4-f9009e739aaa/skills/impeccable/scripts/live-poll.mjs\")",
+      "Bash(echo \"Poll PID: $!\")",
+      "Bash(node '/Users/akarshanchauhan/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/e2f62d0c-b94d-44bb-9a17-b50271bb5648/c11ec88e-8d4e-4c1b-8fd4-f9009e739aaa/skills/impeccable/scripts/live-wrap.mjs' --id 5a0c12c4 --file index.html --selector .hero-content)",
+      "Bash(node '/Users/akarshanchauhan/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/e2f62d0c-b94d-44bb-9a17-b50271bb5648/c11ec88e-8d4e-4c1b-8fd4-f9009e739aaa/skills/impeccable/scripts/live-wrap.mjs' --id 5a0c12c4 --file index.html --classes hero-content)",
+      "Bash(node '/Users/akarshanchauhan/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/e2f62d0c-b94d-44bb-9a17-b50271bb5648/c11ec88e-8d4e-4c1b-8fd4-f9009e739aaa/skills/impeccable/scripts/live-wrap.mjs' --id 867b8398 --count 3 --classes sc-card --tag div --text '101 / Service DesignBuilt around how government services actually work')",
+      "Bash(node '/Users/akarshanchauhan/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/e2f62d0c-b94d-44bb-9a17-b50271bb5648/c11ec88e-8d4e-4c1b-8fd4-f9009e739aaa/skills/impeccable/scripts/live-poll.mjs' --reply 867b8398 done --file src/app.jsx)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(node '/Users/akarshanchauhan/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/e2f62d0c-b94d-44bb-9a17-b50271bb5648/c11ec88e-8d4e-4c1b-8fd4-f9009e739aaa/skills/impeccable/scripts/live-poll.mjs')",
+      "Bash(node -e ' *)",
+      "Bash(grep -n \"cd-section\\\\b\" \"/Users/akarshanchaullah/Documents/UX4G Design System Website/css/component-page.css\" | head -20)"
+    ],
+    "defaultMode": "auto"
+  }
+}
