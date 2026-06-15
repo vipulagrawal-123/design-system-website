@@ -2,6 +2,10 @@
 
 The official documentation and component showcase for the UX4G Design System.
 
+> 📋 **New here / taking over?** Read **[HANDOVER.md](HANDOVER.md)** first — it
+> covers the current component-docs status, the build recipe, the Figma file
+> change, and the hard-won gotchas.
+
 ## 🚀 Local Development
 
 To run the project locally with live-reloading and automatic browser opening:
