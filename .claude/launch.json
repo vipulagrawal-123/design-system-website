@@ -12,6 +12,12 @@
       "runtimeExecutable": "npx",
       "runtimeArgs": ["browser-sync", "start", "--server", "--files", "*.html,css/**/*.css,src/*.jsx", "--no-notify", "--no-open", "--port", "4001", "--startPath", "/UX4G%20Tag.html"],
       "port": 4001
+    },
+    {
+      "name": "browser-sync-3001",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["browser-sync", "start", "--server", "--files", "*.html,css/**/*.css,src/*.jsx", "--no-notify", "--no-open", "--port", "3001", "--startPath", "/UX4G%20Tag.html"],
+      "port": 3001
     }
   ]
 }

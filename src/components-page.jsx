@@ -52,6 +52,165 @@ const _M = {
 };
 
 const MINI_HEROES = {
+  "Input - Aadhaar": () => (
+    <div style={{ display: "flex", flexDirection: "column", gap: 6, alignItems: "stretch", width: 176 }}>
+      <span style={{ ..._M.label(8), color: "rgba(255,255,255,0.7)", letterSpacing: "0.06em", textTransform: "uppercase" }}>Aadhaar</span>
+      <div style={{ ..._M.card, padding: "10px 12px", display: "flex", alignItems: "center", gap: 8 }}>
+        <span style={{ fontFamily: "var(--font-mono, monospace)", fontSize: 12, fontWeight: 700, color: "var(--primary-dark)", letterSpacing: "0.04em" }}>XXXX XXXX 4271</span>
+        <span style={{ marginLeft: "auto", width: 16, height: 16, borderRadius: "50%", background: "var(--amber)", display: "inline-flex", alignItems: "center", justifyContent: "center", color: "var(--primary-dark)", fontSize: 10, fontWeight: 800, flexShrink: 0 }}>✓</span>
+      </div>
+    </div>
+  ),
+  "Input - Pan Card": () => (
+    <div style={{ display: "flex", flexDirection: "column", gap: 6, alignItems: "stretch", width: 170 }}>
+      <span style={{ ..._M.label(8), color: "rgba(255,255,255,0.7)", letterSpacing: "0.06em", textTransform: "uppercase" }}>PAN</span>
+      <div style={{ ..._M.card, padding: "10px 12px", display: "flex", alignItems: "center", gap: 2 }}>
+        <span style={{ fontFamily: "var(--font-mono, monospace)", fontSize: 12, fontWeight: 700, color: "var(--primary-dark)", letterSpacing: "0.1em" }}>ABCDE1234F</span>
+        <span style={{ width: 1.5, height: 12, background: "var(--amber)", marginLeft: 3 }}></span>
+      </div>
+    </div>
+  ),
+  "Backdrop": () => (
+    <div style={{ position: "relative", width: 176, height: 110, borderRadius: 10, background: "rgba(20,10,60,0.55)", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.08)" }}>
+      <div style={{ ..._M.card, width: 96, padding: "12px 14px", display: "flex", flexDirection: "column", gap: 6, boxShadow: "0 0 0 2px var(--amber), 0 0 22px rgba(255,168,39,0.5)" }}>
+        <div style={_M.bar("100%", 0.22)}></div>
+        <div style={_M.bar("65%", 0.16)}></div>
+      </div>
+    </div>
+  ),
+  "System Alert": () => (
+    <div style={{ ..._M.card, width: 178, padding: "10px 12px", background: "rgba(255,168,39,0.18)", border: "1.5px solid var(--amber)", display: "flex", alignItems: "center", gap: 10 }}>
+      <span style={{ width: 0, height: 0, borderLeft: "8px solid transparent", borderRight: "8px solid transparent", borderBottom: "14px solid var(--amber)", flexShrink: 0 }}></span>
+      <div style={{ display: "flex", flexDirection: "column", gap: 5, flex: 1 }}>
+        <div style={{ height: 5, borderRadius: 3, background: "rgba(48,28,125,0.45)", width: "85%" }}></div>
+        <div style={{ height: 5, borderRadius: 3, background: "rgba(48,28,125,0.22)", width: "60%" }}></div>
+      </div>
+    </div>
+  ),
+  "Result list row": () => (
+    <div style={{ ..._M.card, padding:"10px 12px", display:"flex", alignItems:"center", gap:10, width:170 }}>
+      <span style={{ width:34, height:34, borderRadius:7, background:"var(--ux4g-color-primary-200)", flexShrink:0 }}></span>
+      <div style={{ display:"flex", flexDirection:"column", gap:5, flex:1 }}>
+        <div style={_M.bar(78, 0.55)}></div>
+        <div style={_M.bar(48)}></div>
+      </div>
+      <span style={{ ..._M.label(15), color:"var(--amber)", lineHeight:1 }}>&#8594;</span>
+    </div>
+  ),
+  "Mega Menu": () => (
+    <div style={{ display:"flex", flexDirection:"column", gap:5, width:178 }}>
+      <div style={{ ..._M.bar(60, 0.3), height:8, borderRadius:4, background:"rgba(255,255,255,0.5)" }}></div>
+      <div style={{ ..._M.card, padding:"10px 11px", display:"flex", gap:11 }}>
+        {[0,1,2].map(c => (
+          <div key={c} style={{ display:"flex", flexDirection:"column", gap:5, flex:1 }}>
+            <div style={{ ..._M.bar(34, 0.5), ...(c===1 ? { background:"var(--amber)" } : {}) }}></div>
+            <div style={_M.bar(40)}></div>
+            <div style={_M.bar(30)}></div>
+          </div>
+        ))}
+      </div>
+    </div>
+  ),
+  "Mobile App - Header": () => (
+    <div style={{ ..._M.card, padding:"11px 13px", display:"flex", alignItems:"center", justifyContent:"space-between", width:150 }}>
+      <span style={{ ..._M.label(17), lineHeight:1 }}>&#8249;</span>
+      <div style={_M.bar(60, 0.55)}></div>
+      <span style={{ width:17, height:17, borderRadius:"50%", border:"2.5px solid var(--amber)", position:"relative", flexShrink:0 }}>
+        <span style={{ position:"absolute", right:-3, bottom:-3, width:7, height:2.5, background:"var(--amber)", transform:"rotate(45deg)", borderRadius:1 }}></span>
+      </span>
+    </div>
+  ),
+  "Accessibility Widget": () => (
+    <div style={{ display:"flex", alignItems:"flex-end", gap:9 }}>
+      <div style={{ ..._M.card, padding:"8px 11px", display:"flex", alignItems:"baseline", gap:7 }}>
+        <span style={_M.label(9)}>A&#8722;</span>
+        <span style={_M.label(12)}>A</span>
+        <span style={_M.label(14)}>A+</span>
+      </div>
+      <span style={{ width:36, height:36, borderRadius:"50%", background:"var(--amber)", flexShrink:0, position:"relative", boxShadow:"0 4px 12px -2px rgba(48,28,125,0.55)" }}>
+        <span style={{ position:"absolute", top:6, left:"50%", width:7, height:7, borderRadius:"50%", background:"#fff", transform:"translateX(-50%)" }}></span>
+        <span style={{ position:"absolute", top:14, left:"50%", width:18, height:2.5, background:"#fff", borderRadius:2, transform:"translateX(-50%)" }}></span>
+        <span style={{ position:"absolute", top:16, left:"50%", width:2.5, height:11, background:"#fff", borderRadius:2, transform:"translateX(-50%) rotate(18deg)", transformOrigin:"top" }}></span>
+        <span style={{ position:"absolute", top:16, left:"50%", width:2.5, height:11, background:"#fff", borderRadius:2, transform:"translateX(-50%) rotate(-18deg)", transformOrigin:"top" }}></span>
+      </span>
+    </div>
+  ),
+  "Color Picker": () => (
+    <div style={{ ..._M.card, padding: "12px 14px", display: "flex", flexDirection: "column", alignItems: "center", gap: 9 }}>
+      <div style={{ display: "flex", gap: 6 }}>
+        <span style={{ width: 18, height: 18, borderRadius: 5, background: "var(--primary)" }}></span>
+        <span style={{ width: 18, height: 18, borderRadius: 5, background: "var(--primary-deep)", outline: "2px solid var(--amber)", outlineOffset: 1 }}></span>
+        <span style={{ width: 18, height: 18, borderRadius: 5, background: "var(--ux4g-color-primary-300)" }}></span>
+        <span style={{ width: 18, height: 18, borderRadius: 5, background: "var(--amber)" }}></span>
+        <span style={{ width: 18, height: 18, borderRadius: 5, background: "#fff", border: "1px solid rgba(48,28,125,0.18)" }}></span>
+      </div>
+      <span style={{ fontFamily: "monospace", fontSize: 10, fontWeight: 700, letterSpacing: "0.04em", color: "var(--primary-dark)" }}>#6A4EFF</span>
+    </div>
+  ),
+  "Comment": () => (
+    <div style={{ position: "relative", width: 150 }}>
+      <div style={{ ..._M.card, padding: "11px 12px", borderRadius: 10, display: "flex", flexDirection: "column", gap: 7 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 7 }}>
+          <span style={{ width: 16, height: 16, borderRadius: 999, background: "var(--ux4g-color-primary-300)" }}></span>
+          <span style={{ ..._M.bar(58, 0.35) }}></span>
+        </div>
+        <span style={{ ..._M.bar(110) }}></span>
+        <span style={{ ..._M.bar(78) }}></span>
+      </div>
+      <span style={{ position: "absolute", top: -4, right: -4, width: 10, height: 10, borderRadius: 999, background: "var(--amber)", border: "2px solid var(--primary-deep)" }}></span>
+      <span style={{ position: "absolute", bottom: -6, left: 14, width: 14, height: 14, background: "#fff", borderRadius: 2, transform: "rotate(45deg)" }}></span>
+    </div>
+  ),
+  "Cursor": () => (
+    <div style={{ display: "flex", alignItems: "flex-start", gap: 4 }}>
+      <svg width="34" height="38" viewBox="0 0 34 38" fill="none">
+        <path d="M6 4 L6 30 L13 23 L18 34 L23 31 L18 20 L28 20 Z" fill="#fff" stroke="var(--primary-dark)" strokeWidth="2" strokeLinejoin="round" />
+      </svg>
+      <span style={{ ..._M.amberPill, padding: "5px 9px", borderRadius: 6, marginTop: 16, display: "flex", alignItems: "center" }}>
+        <span style={{ width: 30, height: 5, borderRadius: 3, background: "rgba(255,255,255,0.95)" }}></span>
+      </span>
+    </div>
+  ),
+  "Feedback Widget": () => (
+    <div style={{ ..._M.card, padding: "9px 14px", borderRadius: 999, display: "flex", alignItems: "center", gap: 8 }}>
+      <svg width="16" height="16" viewBox="0 0 16 16">
+        <path d="M8 1 L10 5.6 L15 6.1 L11.3 9.4 L12.4 14.3 L8 11.7 L3.6 14.3 L4.7 9.4 L1 6.1 L6 5.6 Z" fill="var(--amber)" />
+      </svg>
+      <span style={{ ..._M.bar(54, 0.4) }}></span>
+    </div>
+  ),
+  "File Type Icon": () => (
+    <div style={{ position: "relative", width: 76 }}>
+      <div style={{ ..._M.card, position: "relative", padding: "16px 14px 14px", display: "flex", flexDirection: "column", gap: 7, borderTopRightRadius: 0 }}>
+        <span style={{ position: "absolute", top: 0, right: 0, width: 0, height: 0, borderLeft: "16px solid transparent", borderTop: "16px solid var(--ux4g-color-primary-200)" }}></span>
+        <span style={_M.bar("80%", 0.18)}></span>
+        <span style={_M.bar("55%", 0.18)}></span>
+        <span style={{ alignSelf: "flex-start", marginTop: 4, padding: "3px 10px", borderRadius: 999, ..._M.amberPill, fontFamily: "var(--font-display)", fontSize: 10, fontWeight: 800, letterSpacing: "0.04em" }}>PDF</span>
+      </div>
+    </div>
+  ),
+  "Focus Ring": () => (
+    <div style={{ position: "relative", display: "inline-flex" }}>
+      <div style={{ ..._M.card, padding: "9px 18px", borderRadius: 999, display: "flex", alignItems: "center" }}>
+        <span style={{ width: 52, height: 7, borderRadius: 3.5, background: "var(--primary-dark)" }}></span>
+      </div>
+      <span style={{ position: "absolute", inset: -5, borderRadius: 999, border: "2px solid var(--amber)", boxShadow: "0 0 14px rgba(255,168,39,0.55)" }}></span>
+    </div>
+  ),
+  "Map of India": () => (
+    <div style={{ position: "relative", width: 116, display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <img src="assets/images/pattern-thumbs/india-outline.png" alt="" style={{ width: "100%", height: "auto", display: "block", filter: "drop-shadow(0 4px 9px rgba(20,10,60,0.4))" }} />
+    </div>
+  ),
+  "Slot (Deprecated)": () => (
+    <div style={{ position: "relative", width: 150 }}>
+      <div style={{ borderRadius: 8, border: "1.5px dashed rgba(255,255,255,0.4)", padding: "20px 12px", display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <span style={{ fontFamily: "var(--font-mono, monospace)", fontSize: 12, fontWeight: 600, color: "rgba(255,255,255,0.55)" }}>{"{ slot }"}</span>
+        <span style={{ position: "absolute", top: -6, right: -6, width: 7, height: 7, borderRadius: "50%", background: "var(--amber)" }}></span>
+      </div>
+      <span style={{ position: "absolute", bottom: -7, left: 10, padding: "2px 6px", borderRadius: 3, background: "rgba(255,255,255,0.12)", fontFamily: "var(--font-display)", fontSize: 7, fontWeight: 700, letterSpacing: "0.08em", color: "rgba(255,255,255,0.5)" }}>DEPRECATED</span>
+    </div>
+  ),
   // ─── Form Elements ────────────────────────────────────────────────
   "Button": () => (
     <div style={{ position: "relative", display: "flex", alignItems: "center", gap: 6 }}>
@@ -110,7 +269,7 @@ const MINI_HEROES = {
       </div>
     </div>
   ),
-  "Switch / Toggle": () => (
+  "Toggle": () => (
     <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
       <div style={{ width: 44, height: 22, borderRadius: 999, background: "rgba(255,255,255,0.22)", padding: 3, boxSizing: "border-box" }}>
         <div style={{ width: 16, height: 16, borderRadius: "50%", background: "#fff" }}></div>
@@ -172,7 +331,7 @@ const MINI_HEROES = {
       <span style={{ ..._M.label(7), color: "var(--amber)", textTransform: "uppercase", letterSpacing: "0.06em" }}>✓ 12 DIGITS · VERIFIED</span>
     </div>
   ),
-  "Input OTP": () => (
+  "Input - OTP": () => (
     <div style={{ display: "flex", gap: 6 }}>
       {["4","8","3","7","",""].map((v, i) => (
         <div key={i} style={{
@@ -231,7 +390,7 @@ const MINI_HEROES = {
   ),
 
   // ─── Feedback ────────────────────────────────────────────────────
-  "Alert / Toast": () => (
+  "Context Alert": () => (
     <div style={{ ..._M.card, padding: "10px 12px", display: "flex", alignItems: "flex-start", gap: 8, borderLeft: "3px solid #16a34a", width: 180 }}>
       <span style={{ width: 18, height: 18, borderRadius: "50%", background: "#16a34a", color: "#fff", display: "inline-flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 11, flexShrink: 0 }}>✓</span>
       <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4 }}>
@@ -260,7 +419,7 @@ const MINI_HEROES = {
   "Spinner": () => (
     <div style={{ width: 44, height: 44, borderRadius: "50%", border: "5px solid rgba(255,255,255,0.18)", borderTopColor: "var(--amber)", borderRightColor: "var(--amber)", animation: "spin 1.2s linear infinite", boxShadow: "0 0 20px rgba(255,168,39,0.4)" }}></div>
   ),
-  "Progress Indicator": () => (
+  "Progress Indicators": () => (
     <div style={{ width: 170, display: "flex", flexDirection: "column", gap: 6 }}>
       <div style={{ height: 8, borderRadius: 4, background: "rgba(255,255,255,0.18)", overflow: "hidden" }}>
         <div style={{ height: "100%", width: "65%", background: "var(--amber)", borderRadius: 4, boxShadow: "0 0 8px rgba(255,168,39,0.6)" }}></div>
@@ -270,7 +429,7 @@ const MINI_HEROES = {
       </div>
     </div>
   ),
-  "Feedback (Rating)": () => (
+  "Feedback": () => (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
       <div style={{ display: "flex", gap: 4 }}>
         {[1,2,3,4,5].map(i => <span key={i} style={{ fontSize: 22, color: i <= 4 ? "var(--amber)" : "rgba(255,255,255,0.25)", lineHeight: 1, textShadow: i <= 4 ? "0 0 10px rgba(255,168,39,0.5)" : "none" }}>★</span>)}
@@ -278,7 +437,7 @@ const MINI_HEROES = {
       <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 18, color: "#fff", letterSpacing: "-0.02em" }}>4.2</span>
     </div>
   ),
-  "Draft Status Banner": () => (
+  "Draft status banner": () => (
     <div style={{ ..._M.card, padding: "8px 12px", display: "flex", alignItems: "center", gap: 8, borderLeft: "3px solid #d97706", width: 180 }}>
       <span style={{ width: 18, height: 18, borderRadius: "50%", background: "#d97706", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, fontWeight: 800 }}>⟳</span>
       <div style={{ flex: 1 }}>
@@ -363,7 +522,7 @@ const MINI_HEROES = {
       </div>
     </div>
   ),
-  "Table": () => (
+  "Tables": () => (
     <div style={{ ..._M.card, width: 180, overflow: "hidden" }}>
       <div style={{ display: "grid", gridTemplateColumns: "1.5fr 1fr 0.7fr", gap: 6, padding: "6px 10px", background: "rgba(48,28,125,0.06)", fontFamily: "var(--font-display)", fontSize: 7, fontWeight: 800, color: "var(--primary-dark)", letterSpacing: "0.08em", textTransform: "uppercase" }}>
         <span>Service</span><span>Status</span><span>SLA</span>
@@ -434,7 +593,7 @@ const MINI_HEROES = {
       </div>
     </div>
   ),
-  "Status Pipeline": () => (
+  "Status pipeline": () => (
     <div style={{ display: "flex", alignItems: "center", gap: 0 }}>
       <span style={{ width: 18, height: 18, borderRadius: "50%", background: "var(--amber)", color: "var(--primary-dark)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 10 }}>1</span>
       <span style={{ width: 18, height: 2, background: "var(--amber)" }}></span>
@@ -445,7 +604,7 @@ const MINI_HEROES = {
       <span style={{ width: 18, height: 18, borderRadius: "50%", background: "rgba(255,255,255,0.12)", border: "2px solid rgba(255,255,255,0.3)" }}></span>
     </div>
   ),
-  "Journey Timeline": () => (
+  "Journey timeline": () => (
     <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
       {[{s:"done",l:"Filed"},{s:"active",l:"In review"},{s:"pending",l:"Issued"}].map((e, i) => (
         <div key={i} style={{ display: "flex", gap: 8, alignItems: "center", padding: "4px 0" }}>
@@ -478,7 +637,7 @@ const MINI_HEROES = {
       ))}
     </div>
   ),
-  "Slot Grid": () => (
+  "Time slot": () => (
     <div style={{ ..._M.card, width: 180, padding: "8px 10px" }}>
       <span style={{ ..._M.label(8), letterSpacing: "0.05em", textTransform: "uppercase", display: "block", marginBottom: 4 }}>WED · 18 APR</span>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 4 }}>
@@ -576,7 +735,7 @@ const MINI_HEROES = {
       <span style={{ padding: "4px 9px", borderRadius: 999, color: "#fff", border: "1.5px solid rgba(255,255,255,0.4)", fontFamily: "var(--font-display)", fontSize: 9, fontWeight: 700 }}>Welfare</span>
     </div>
   ),
-  "Chip Group": () => (
+  "Chip group": () => (
     <div style={{ display: "flex", flexDirection: "column", gap: 5, alignItems: "center" }}>
       <div style={{ display: "flex", gap: 4 }}>
         <span style={{ padding: "3px 8px", borderRadius: 999, background: "var(--amber)", color: "var(--primary-dark)", fontFamily: "var(--font-display)", fontSize: 8, fontWeight: 800 }}>Aadhaar</span>
@@ -641,7 +800,7 @@ const MINI_HEROES = {
   ),
 
   // ─── Capture ─────────────────────────────────────────────────────
-  "Biometric Capture": () => (
+  "Biometric capture": () => (
     <div style={{ position: "relative", width: 80, height: 80, borderRadius: 12, background: "#fff", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 12px 24px -8px rgba(48,28,125,0.5)" }}>
       {["tl","tr","bl","br"].map(c => (
         <span key={c} style={{
@@ -1294,29 +1453,29 @@ const PAGE_MAP = {
   "Textarea": "UX4G Textarea.html",
   "Checkbox": "UX4G Checkbox.html",
   "Radio Button": "UX4G Radio.html",
-  "Switch / Toggle": "UX4G Switch.html",
+  "Toggle": "UX4G Switch.html",
   "Dropdown Menu": "UX4G Dropdown.html",
   "Combobox": "UX4G Combobox.html",
   "Search": "UX4G Search.html",
   "Slider": "UX4G Slider.html",
   "Form Field Group": "UX4G Form Field Group.html",
-  "Input OTP": "UX4G Input OTP.html",
+  "Input - OTP": "UX4G Input OTP.html",
   "Date Picker": "UX4G Date Picker.html",
   "Time Picker": "UX4G Time Picker.html",
   "File Upload": "UX4G File Upload.html",
   "Link": "UX4G Link.html",
-  "Alert / Toast": "UX4G Alert.html",
+  "Context Alert": "UX4G Alert.html",
   "Badge": "UX4G Badge.html",
   "Tag": "UX4G Tag.html",
   "Spinner": "UX4G Spinner.html",
-  "Progress Indicator": "UX4G Progress.html",
+  "Progress Indicators": "UX4G Progress.html",
   "Tooltip": "UX4G Tooltip.html",
   "Modal": "UX4G Modal.html",
   "Dialog": "UX4G Dialog.html",
   "Popover": "UX4G Popover.html",
   "Empty State": "UX4G Empty State.html",
   "Card": "UX4G Card.html",
-  "Table": "UX4G Table.html",
+  "Tables": "UX4G Table.html",
   "Accordion": "UX4G Accordion.html",
   "List": "UX4G List.html",
   "Avatar": "UX4G Avatar.html",
@@ -1328,22 +1487,22 @@ const PAGE_MAP = {
   "Navbar": "UX4G Navbar.html",
   "Drawer": "UX4G Drawer.html",
   "Chip": "UX4G Chip.html",
-  "Chip Group": "UX4G Chip Group.html",
+  "Chip group": "UX4G Chip Group.html",
   "Divider": "UX4G Divider.html",
   "Icon Button": "UX4G Icon Button.html",
   "Footer": "UX4G Footer.html",
   "Accessibility Bar": "UX4G Accessibility Bar.html",
-  "Feedback (Rating)": "UX4G Feedback Rating.html",
-  "Draft Status Banner": "UX4G Draft Status Banner.html",
+  "Feedback": "UX4G Feedback Rating.html",
+  "Draft status banner": "UX4G Draft Status Banner.html",
   "SLA Progress Indicator": "UX4G SLA Progress Indicator.html",
   "Carousel": "UX4G Carousel.html",
-  "Status Pipeline": "UX4G Status Pipeline.html",
+  "Status pipeline": "UX4G Status Pipeline.html",
   "Escalation Tree": "UX4G Escalation Tree.html",
-  "Journey Timeline": "UX4G Journey Timeline.html",
+  "Journey timeline": "UX4G Journey Timeline.html",
   "Checklist": "UX4G Checklist.html",
-  "Slot Grid": "UX4G Slot Grid.html",
+  "Time slot": "UX4G Slot Grid.html",
   "Social Links": "UX4G Social Links.html",
-  "Biometric Capture": "UX4G Biometric Capture.html",
+  "Biometric capture": "UX4G Biometric Capture.html",
 };
 
 /* ───────────────── Banner variant map (mirrors component pages) ───────────────── */
@@ -1358,9 +1517,9 @@ const BANNER_VARIANT = {
   "Dropdown Menu": "dropdown",
   "Checkbox": "checkbox",
   "Radio Button": "radio",
-  "Switch / Toggle": "toggle",
+  "Toggle": "toggle",
   "Slider": "slider",
-  "Input OTP": "otp",
+  "Input - OTP": "otp",
   "Date Picker": "card",
   "Time Picker": "card",
   "File Upload": "card",
@@ -1369,31 +1528,31 @@ const BANNER_VARIANT = {
   "Empty State": "card",
   "List": "card",
   "Carousel": "card",
-  "Biometric Capture": "card",
-  "Alert / Toast": "alert",
-  "Draft Status Banner": "alert",
+  "Biometric capture": "card",
+  "Context Alert": "alert",
+  "Draft status banner": "alert",
   "Badge": "badge",
   "Tag": "badge",
   "Chip": "badge",
-  "Chip Group": "badge",
-  "Feedback (Rating)": "badge",
+  "Chip group": "badge",
+  "Feedback": "badge",
   "Spinner": "spinner",
-  "Progress Indicator": "spinner",
+  "Progress Indicators": "spinner",
   "SLA Progress Indicator": "spinner",
   "Modal": "modal",
   "Dialog": "modal",
   "Popover": "modal",
   "Drawer": "modal",
-  "Table": "table",
-  "Slot Grid": "table",
+  "Tables": "table",
+  "Time slot": "table",
   "Accordion": "accordion",
   "Checklist": "accordion",
   "Stepper": "stepper",
-  "Status Pipeline": "stepper",
+  "Status pipeline": "stepper",
   "Pagination": "stepper",
   "Icon Button": "stepper",
   "Escalation Tree": "stepper",
-  "Journey Timeline": "stepper",
+  "Journey timeline": "stepper",
   "Tab": "tab",
   "Navbar": "tab",
   "Accessibility Bar": "tab",
@@ -1403,6 +1562,22 @@ const BANNER_VARIANT = {
   "Tooltip": "tooltip",
   "Divider": "divider",
   "Footer": "divider",
+  "Input - Aadhaar": "input",
+  "Input - Pan Card": "input",
+  "Backdrop": "modal",
+  "System Alert": "alert",
+  "Result list row": "table",
+  "Mega Menu": "tab",
+  "Mobile App - Header": "tab",
+  "Accessibility Widget": "tab",
+  "Color Picker": "card",
+  "Comment": "tooltip",
+  "Cursor": "card",
+  "Feedback Widget": "badge",
+  "File Type Icon": "card",
+  "Focus Ring": "input",
+  "Map of India": "card",
+  "Slot (Deprecated)": "table",
 };
 
 /* ───────────────── Group data (mirrors the per-page quick-nav) ───────────────── */
@@ -1413,21 +1588,24 @@ const GROUPS = [
     short: "Inputs, controls and selection for every form.",
     desc: "Inputs, controls and selection — the foundation of every citizen-facing form, from a 2-field login to a 40-field welfare application.",
     components: [
-      { name: "Button",            desc: "Primary action surface to commit choices and progress through a flow." },
-      { name: "Input",             desc: "Single-line text entry — prefix, suffix, validation and Indic scripts." },
-      { name: "Textarea",          desc: "Multi-line input for grievance text, address details and longform fields." },
-      { name: "Checkbox",          desc: "Multi-select control for consent, opt-ins and document checklists." },
-      { name: "Radio Button",      desc: "Single-choice control for mutually exclusive options, e.g. auth method." },
-      { name: "Switch / Toggle",   desc: "Immediate-effect on/off control for preferences and accessibility modes." },
-      { name: "Dropdown Menu",     desc: "Compact single-select for fixed-length lists like state, district, language." },
-      { name: "Combobox",          desc: "Searchable dropdown for long lists, pincodes, districts, organisations." },
-      { name: "Search",            desc: "Type-ahead search across services, documents and the component library." },
-      { name: "Slider",            desc: "Range and single-thumb input for income brackets, age and filter ranges." },
-      { name: "Form Field Group",  desc: "Composed label + input + help text + error — the canonical form unit." },
-      { name: "Input OTP",         desc: "6-digit segmented input with auto-advance, paste support and resend timer." },
-      { name: "Date Picker",       desc: "Calendar-based date selection — single date or range, DD/MM/YYYY, with month and year quick-jump." },
-      { name: "Time Picker",       desc: "Time-of-day entry — scroll hours and minutes, AM/PM or 24-hour, for appointments and reminders." },
-      { name: "File Upload",       desc: "Drag-and-drop and click-to-browse with progress, mime checks and previews." },
+      { name: "Button", desc: "Primary action surface to commit choices and progress through a flow." },
+      { name: "Icon Button", desc: "Compact action when there's no space for a label. Tooltip and aria-label required." },
+      { name: "Checkbox", desc: "Multi-select control for consent, opt-ins and document checklists." },
+      { name: "Combobox", desc: "Searchable dropdown for long lists, pincodes, districts, organisations." },
+      { name: "Date Picker", desc: "Calendar-based date selection, single date or range, DD/MM/YYYY with quick-jump." },
+      { name: "File Upload", desc: "Drag-and-drop dropzone with uploaded-file rows, progress and mime checks." },
+      { name: "Form Field Group", desc: "Composed label, input, help text and error — the canonical form unit." },
+      { name: "Input", desc: "Single-line text entry with prefix, suffix, validation and Indic scripts." },
+      { name: "Input - Aadhaar", desc: "12-digit Aadhaar entry with masking, VID support and checksum validation." },
+      { name: "Input - OTP", desc: "6-digit segmented input with auto-advance, paste support and resend timer." },
+      { name: "Input - Pan Card", desc: "10-character PAN entry with format mask and uppercase auto-correct." },
+      { name: "Textarea", desc: "Multi-line input for grievance text, address details and longform fields." },
+      { name: "Dropdown Menu", desc: "Compact single-select for fixed-length lists like state, district, language." },
+      { name: "Radio Button", desc: "Single-choice control for mutually exclusive options, e.g. auth method." },
+      { name: "Search", desc: "Type-ahead search across services, documents and the component library." },
+      { name: "Slider", desc: "Range and single-thumb input for income brackets, age and filter ranges." },
+      { name: "Time Picker", desc: "Time-of-day entry, scroll hours and minutes, AM/PM or 24-hour." },
+      { name: "Toggle", desc: "Immediate-effect on/off control for preferences and accessibility modes." },
     ]
   },
   {
@@ -1436,19 +1614,20 @@ const GROUPS = [
     short: "Status, progress and confirmation, made clear.",
     desc: "Telling people what just happened, what's happening now and what they need to do next — without overwhelming.",
     components: [
-      { name: "Alert / Toast",            desc: "Inline and floating notifications across success, warning, danger and info." },
-      { name: "Badge",                    desc: "Notification count for nav items, inbox and pending action surfaces." },
-      { name: "Tag",                      desc: "Removable label for applied filters, attached documents and category markers." },
-      { name: "Spinner",                  desc: "Indeterminate loader for short waits, API calls, validation, search." },
-      { name: "Progress Indicator",       desc: "Linear and stepped progress for forms, uploads and multi-page journeys." },
-      { name: "Feedback (Rating)",        desc: "Star rating + free-text capture for post-service experience surveys." },
-      { name: "Draft Status Banner",      desc: "Persistent banner that confirms drafts are auto-saved and recoverable." },
-      { name: "SLA Progress Indicator",   desc: "Right-to-Service Act timer that shows time remaining against statutory deadline." },
-      { name: "Empty State",              desc: "Helpful, never apologetic — guides the next action when there's no data." },
-      { name: "Tooltip",                  desc: "Contextual hint on hover or focus for icon-button labels and abbreviation expansions." },
-      { name: "Modal",                    desc: "Blocking overlay for confirmations, submissions and consent capture." },
-      { name: "Dialog",                   desc: "Destructive-action confirmation with explicit accept and dismiss paths." },
-      { name: "Popover",                  desc: "Anchored helper for contextual content, date pickers, menus, info." },
+      { name: "Backdrop", desc: "Dimming layer behind modals, drawers and sheets to focus attention." },
+      { name: "Badge", desc: "Notification count for nav items, inbox and pending action surfaces." },
+      { name: "Context Alert", desc: "Inline contextual message beside the content it concerns: info, success, warning, error." },
+      { name: "Draft status banner", desc: "Persistent banner that confirms drafts are auto-saved and recoverable." },
+      { name: "Drawer", desc: "Side-anchored panel for filters, side navigation and secondary detail." },
+      { name: "Feedback", desc: "Star rating and free-text capture for post-service experience surveys." },
+      { name: "Modal", desc: "Blocking overlay for confirmations, submissions and consent capture." },
+      { name: "Popover", desc: "Anchored helper for contextual content, date pickers, menus, info." },
+      { name: "Progress Indicators", desc: "Linear and stepped progress for forms, uploads and multi-page journeys." },
+      { name: "Spinner", desc: "Indeterminate loader for short waits, API calls, validation, search." },
+      { name: "SLA Progress Indicator", desc: "Right-to-Service Act timer showing time remaining against a statutory deadline." },
+      { name: "System Alert", desc: "Page-level banner for outages, maintenance and system-wide notices." },
+      { name: "Tag", desc: "Display-only label for status, category, version and compliance markers." },
+      { name: "Tooltip", desc: "Contextual hint on hover or focus for icon-button labels and abbreviations." },
     ]
   },
   {
@@ -1457,18 +1636,21 @@ const GROUPS = [
     short: "How citizens see their data and progress.",
     desc: "How citizens see their data, their progress and their entitlements — from a single badge to a full case-tracking timeline.",
     components: [
-      { name: "Card",              desc: "Surface for a discrete unit of content — service, certificate, scheme." },
-      { name: "Table",             desc: "Sortable, paginated rows for transaction history, applications and audit logs." },
-      { name: "Accordion",         desc: "Vertically stacked sections for long-form content like FAQs and eligibility." },
-      { name: "Carousel",          desc: "Slideshow for announcements, schemes and featured services." },
-      { name: "List",              desc: "Vertically stacked records — people, documents, addresses." },
-      { name: "Avatar",            desc: "Profile representation with initials, image and stacked group variants." },
-      { name: "Image",             desc: "Loading, error and lazy-load behaviour for document scans and photos." },
-      { name: "Status Pipeline",   desc: "Horizontal stepper for application status — Filed → Verified → Issued." },
-      { name: "Journey Timeline",  desc: "Vertical chronological log of every event in a citizen's case." },
-      { name: "Escalation Tree",   desc: "Hierarchical view of grievance levels — SDM, DM, Commissioner." },
-      { name: "Checklist",         desc: "Required-documents view with completion state and inline upload hooks." },
-      { name: "Slot Grid",         desc: "Time-slot selection for appointments and biometric capture." },
+      { name: "Accordion", desc: "Vertically stacked sections for long-form content like FAQs and eligibility." },
+      { name: "Avatar", desc: "Profile representation with initials, image and stacked group variants." },
+      { name: "Card", desc: "Surface for a discrete unit of content: service, certificate, scheme." },
+      { name: "Carousel", desc: "Slideshow for announcements, schemes and featured services." },
+      { name: "Chip", desc: "Toggleable filter for faceted navigation across long service catalogues." },
+      { name: "Chip group", desc: "Grouped filter chips with single- or multi-select behaviour." },
+      { name: "Divider", desc: "Visual separator for sections, lists and form groups, with optional label." },
+      { name: "Empty State", desc: "Helpful, never apologetic — guides the next action when there's no data." },
+      { name: "Image", desc: "Loading, error and lazy-load behaviour for document scans and photos." },
+      { name: "Journey timeline", desc: "Vertical chronological log of every event in a citizen's case." },
+      { name: "List", desc: "Vertically stacked records: people, documents, addresses." },
+      { name: "Result list row", desc: "Single search-result row with title, meta and quick actions." },
+      { name: "Status pipeline", desc: "Horizontal stepper for application status: Filed, Verified, Issued." },
+      { name: "Tables", desc: "Sortable, paginated rows for transaction history, applications and audit logs." },
+      { name: "Time slot", desc: "Time-slot selection grid for appointments and biometric capture." },
     ]
   },
   {
@@ -1477,28 +1659,15 @@ const GROUPS = [
     short: "Wayfinding through deep service catalogues.",
     desc: "Wayfinding and orientation components to help citizens move through deep service catalogues.",
     components: [
-      { name: "Link",         desc: "In-line and standalone text navigation that respects underline, focus and visited states." },
-      { name: "Breadcrumb",   desc: "Where am I, and how did I get here — for deep service catalogues." },
-      { name: "Tab",          desc: "Mutually exclusive content panels within a single page." },
-      { name: "Stepper",      desc: "Multi-step process indicator with completed, active and pending states." },
-      { name: "Pagination",   desc: "Page-by-page navigation for tables and long result sets." },
-      { name: "Navbar",       desc: "Top-level navigation with logo, links, language switch and search." },
-      { name: "Drawer",       desc: "Side-anchored panel for filters, side navigation and secondary detail." },
-      { name: "Chip",         desc: "Toggleable filter for faceted navigation across long service catalogues." },
-      { name: "Chip Group",   desc: "Grouped filter chips with single- or multi-select behaviour." },
-    ]
-  },
-  {
-    id: "utility",
-    name: "Utility",
-    short: "Overlays, primitives and accessibility helpers.",
-    desc: "The connective tissue — overlays, primitives and accessibility helpers that hold every page together.",
-    components: [
-      { name: "Divider",            desc: "Visual separator for sections, lists and form groups, with optional label." },
-      { name: "Icon Button",        desc: "When you need a Button but have no space for a label. Tooltip + aria-label required." },
-      { name: "Footer",             desc: "Statutory disclosures, helplines and the tricolour bar — every page ends here." },
-      { name: "Social Links",       desc: "Row of social media icons linking to the department's official accounts." },
-      { name: "Accessibility Bar",  desc: "Always-on toolbar surfacing text size, language and contrast controls." },
+      { name: "Breadcrumb", desc: "Where am I, and how did I get here, for deep service catalogues." },
+      { name: "Footer", desc: "Statutory disclosures, helplines and the tricolour bar — every page ends here." },
+      { name: "Link", desc: "In-line and standalone text navigation with underline, focus and visited states." },
+      { name: "Mega Menu", desc: "Multi-column dropdown for browsing the full catalogue by ministry." },
+      { name: "Mobile App - Header", desc: "Compact app header with back, title, search and overflow actions." },
+      { name: "Navbar", desc: "Top-level navigation with logo, links, language switch and search." },
+      { name: "Pagination", desc: "Page-by-page navigation for tables and long result sets." },
+      { name: "Stepper", desc: "Multi-step process indicator with completed, active and pending states." },
+      { name: "Tab", desc: "Mutually exclusive content panels within a single page." },
     ]
   },
   {
@@ -1507,7 +1676,26 @@ const GROUPS = [
     short: "Identity, documents and payments, verified.",
     desc: "The hard bits — pulling identity, documents and payments out of the real world and into a verified record.",
     components: [
-      { name: "Biometric Capture",  desc: "Fingerprint and face capture frame with retry, quality check and timeout." },
+      { name: "Biometric capture", desc: "Fingerprint and face capture frame with retry, quality check and timeout." },
+    ]
+  },
+  {
+    id: "utility",
+    name: "Utility",
+    short: "Overlays, primitives and accessibility helpers.",
+    desc: "The connective tissue — overlays, primitives and accessibility helpers that hold every page together.",
+    components: [
+      { name: "Accessibility Bar", desc: "Always-on toolbar surfacing text size, language and contrast controls." },
+      { name: "Accessibility Widget", desc: "Floating panel for text size, contrast, spacing and reading aids." },
+      { name: "Color Picker", desc: "Swatch and hex/HSL selection for theming and design tokens." },
+      { name: "Comment", desc: "Threaded annotation for review, feedback and collaborative sign-off." },
+      { name: "Cursor", desc: "Custom pointer and presence cursors for collaborative surfaces." },
+      { name: "Feedback Widget", desc: "Always-available prompt to rate or report an issue on any page." },
+      { name: "File Type Icon", desc: "Format-coded icons for PDF, image, doc and archive attachments." },
+      { name: "Focus Ring", desc: "Visible keyboard-focus outline that meets WCAG focus-appearance." },
+      { name: "Map of India", desc: "Interactive state map for region selection and jurisdiction routing." },
+      { name: "Slot (Deprecated)", desc: "Legacy slot primitive, kept for migration and superseded by Time slot." },
+      { name: "Social Links", desc: "Row of social media icons linking to the department's official accounts." },
     ]
   },
 ];
